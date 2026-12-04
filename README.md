@@ -32,5 +32,5 @@
 ## Connect With Me
 
 - GitHub: https://github.com/srivastavaharshit016-commits
-- LinkedIn: https://www.linkedin.com/in/harshit-srivastava-945041453
+- LinkedIn: https://www.linkedin.com/in/harshit-srivastava-3b0666437/
 - Email: 2601010286@krmu.edu.in
