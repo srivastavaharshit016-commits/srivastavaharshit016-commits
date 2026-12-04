@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I am Harshit Srivastava!
 
-<!--
-**srivastavaharshit016-commits/srivastavaharshit016-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram.
+- Currently learning Python, Linux, Git and GitHub.
+- Interested in Artificial Intelligence, Machine Learning and Data Science.
+- Exploring programming and improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash |
+| Tools | Git, GitHub, VS Code |
+| Operating System | Linux, Ubuntu |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- **CSE103 Lab – LAB 3**
+- Git workflows, API interaction and Markdown documentation.
+- GitHub Profile: https://github.com/srivastavaharshit016-commits
+
+## Currently Working On
+
+- Semester 1 lab projects.
+- Practising Python programming.
+- Learning Git and GitHub workflows.
+- Building problem-solving skills.
+
+## Connect With Me
+
+- GitHub: https://github.com/srivastavaharshit016-commits
+- LinkedIn: https://www.linkedin.com/in/harshit-srivastava-945041453
+- Email: 2601010286@krmu.edu.in
